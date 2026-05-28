@@ -1,0 +1,19 @@
+Part 4: Data Subset Analysis
+
+Subset: melanoma PBMC baseline samples from miraclib-treated patients
+Total samples: 656
+
+Samples by project
+project  n_samples
+   prj1        384
+   prj3        272
+
+Subjects by response
+response  n_subjects
+      no         325
+     yes         331
+
+Subjects by sex
+sex  n_subjects
+  F         312
+  M         344
